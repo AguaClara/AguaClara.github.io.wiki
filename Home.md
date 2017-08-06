@@ -4,3 +4,6 @@ This wiki explains basic layout, highlights the various tools we use, and should
 
 # Overview of the POST Ecosystem: 
 [[/images/POST_Ecosystem.png|POST Ecosystem]]
+
+# Useful terms and links:
+* We use a [JAMStack](https://snipcart.com/blog/jamstack-clients-static-site-cms) (Java script, API and markup static site)
